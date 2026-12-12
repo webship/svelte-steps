@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/svelte-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for Svelte apps, SvelteKit first, a plugin for webship-js (Playwright and Cucumber): steps that wait for the app to take the server's page over, follow its own navigation to the end, submit its form actions with JavaScript and without, and wait on its data, its error pages, its frames and its transitions, never on a fixed time.",
   "main": "tests/step-definitions/svelte-helpers.js",
   "files": [
@@ -40,6 +40,10 @@
     "gherkin"
   ],
   "author": "Webship.co",
+  "funding": {
+    "type": "individual",
+    "url": "https://webship.co/sponsor"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
