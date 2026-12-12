@@ -396,6 +396,10 @@ JavaScript and without, the frames of a spring and the animation of a refused wo
 steps were written from that, and are proven on SvelteKit 3.4 with Svelte 5.59 and the Node adapter, in English, with
 Chromium, with JavaScript and without.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT (see `LICENSE`).
