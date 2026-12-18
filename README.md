@@ -2,6 +2,10 @@
 
 # svelte-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/svelte-steps) · [GitHub](https://github.com/webship/svelte-steps) · [Issues](https://github.com/webship/svelte-steps/issues) · [Releases](https://github.com/webship/svelte-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/svelte-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for Svelte apps, SvelteKit first, for [webship-js](https://webship.co/docs/webship-js/2.0.x),
 a BDD browser automation harness built on Playwright and Cucumber-js.
 
@@ -181,8 +185,12 @@ Not tested: snapshots, shallow routing, streamed data, a service worker, and the
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/svelte-steps
+npm install --save-dev webship-js @webship-js/svelte-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-svelte`](https://webship.co/docs/webship-workspace/1.0.x/plugins/svelte) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-svelte#install).
 
 ## Quick start
 
@@ -218,6 +226,10 @@ Feature: Signing in
 ```
 
 Run `npx cucumber-js --dry-run` once: it reports any undefined or ambiguous step before a browser opens.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
